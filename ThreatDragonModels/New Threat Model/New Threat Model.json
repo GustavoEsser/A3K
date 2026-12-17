@@ -1,0 +1,21 @@
+{
+  "version": "2.6.2",
+  "release_version": "1.0",
+  "released_at": "2026-12-17",
+  "summary": {
+    "title": "New Threat Model",
+    "owner": "Gustavo",
+    "description": "",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 0,
+    "reviewer": "Gustavo",
+    "threatTop": 0
+  }
+}
