@@ -5,7 +5,7 @@
   "summary": {
     "title": "New Threat Model",
     "owner": "Gustavo",
-    "description": "",
+    "description": "System detection workloads in K8S and inventory resources ",
     "id": 0
   },
   "detail": {
@@ -13,8 +13,18 @@
       "renderMarkdown": true
     },
     "contributors": [],
-    "diagrams": [],
-    "diagramTop": 0,
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "New STRIDE diagram",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": []
+      }
+    ],
+    "diagramTop": 1,
     "reviewer": "Gustavo",
     "threatTop": 0
   }
